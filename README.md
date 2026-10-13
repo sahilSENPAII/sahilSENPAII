@@ -37,9 +37,9 @@
 |---|---|---|
 | **LLM Routing Gateway** <br/><sub>internship project, NETSCOUT (proprietary)</sub> | Production gateway that routes requests across multiple LLM providers | FastAPI, asyncio, circuit breakers, rate limiting, multi-strategy load balancing |
 | [**Murmur**](https://github.com/sahilSENPAII/murmur) <br/><sub>fork of [mightbeanshuu/murmur](https://github.com/mightbeanshuu/murmur)</sub> | Event-driven AI agent orchestrator: a planner builds a task graph, worker agents run in parallel, validators request revisions, a synthesizer produces the answer | Next.js, Go, PostgreSQL, Redis, Temporal |
+| [**Marg (Smart India Hackathon 2026)**](https://github.com/ranjesh24/sih-tracker) <br/><sub>4-person team project, I owned the backend and the ML workflow</sub> | City-wide multi-camera vehicle tracking and re-identification for Indian roads, fusing plate OCR, visual Re-ID and a spatio-temporal feasibility gate | YOLOv8 + ByteTrack, OSNet Re-ID, EasyOCR, FastAPI + SQLite + FAISS, React + TypeScript + Leaflet. Cleared the BIT Mesra internal round |
 | [**UPI Fraud Detection**](https://github.com/sahilSENPAII/upi-fraud-detection) | End-to-end fraud detection system on the PaySim dataset (6.3M transactions) | XGBoost, SMOTE for class imbalance, SHAP explanations, FastAPI + React, Dockerized |
 | [**Medical QA with LoRA**](https://github.com/sahilSENPAII/medical-qa-lora) | Fine-tuned LLaMA-3.2-1B-Instruct on MedQuAD with LoRA / PEFT on a Colab T4 | ROUGE-L 0.180 → 0.195, BERTScore-F1 0.839 → 0.841 |
-| [**Marg (Smart India Hackathon 2026)**](https://github.com/ranjesh24/sih-tracker) <br/><sub>4-person team project, I owned the backend</sub> | City-wide multi-camera vehicle tracking and re-identification for Indian roads, fusing plate OCR, visual Re-ID and a spatio-temporal feasibility gate | YOLOv8 + ByteTrack, OSNet Re-ID, EasyOCR, FastAPI + SQLite + FAISS, React + TypeScript + Leaflet. Cleared the BIT Mesra internal round |
 
 ---
 
