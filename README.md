@@ -19,7 +19,7 @@
 - Pre-final year B.Tech, Electronics & Communication Engineering, **BIT Mesra**
 - Former **SWE Intern @ NETSCOUT**, where I built a production LLM routing gateway
 - Interested in **LLM infrastructure**: gateways, routing, agent orchestration and reliable AI systems
-- Contributing to open source, starting with **LiteLLM**
+- Contributing to open source: 4 merged PRs in **Apache Airflow**
 
 ---
 
@@ -36,7 +36,9 @@
 | Project | Description | Highlights |
 |---|---|---|
 | **LLM Routing Gateway** <br/><sub>internship project, NETSCOUT (proprietary)</sub> | Production gateway that routes requests across multiple LLM providers | FastAPI, asyncio, circuit breakers, rate limiting, multi-strategy load balancing |
-| [**Murmur**](https://github.com/sahilSENPAII/murmur) <br/><sub>fork of [mightbeanshuu/murmur](https://github.com/mightbeanshuu/murmur)</sub> | Event-driven AI agent orchestrator: a planner builds a task graph, worker agents run in parallel, validators request revisions, a synthesizer produces the answer | Next.js, Go, PostgreSQL, Redis, Temporal |
+| [**Murmur**](https://github.com/sahilSENPAII/murmur) | Event-driven AI agent orchestrator: a planner builds a task graph, worker agents run in parallel, validators request revisions, a synthesizer produces the answer | Next.js, Go, PostgreSQL, Redis, Temporal |
+| [**Leash**](https://github.com/sahilSENPAII/LEASH-Spending-Firewall-for-AI-agents) | Spending firewall between AI agents and PayPal: every agent payment is checked against user-signed limits and gets ALLOW, STEP_UP (human approval) or BLOCK, to stop prompt-injected agents from overspending | FastAPI, MCP server, Ed25519-signed mandates, Groq LLM intent judge, XGBoost anomaly model, hash-chained audit log, PostgreSQL, React + AG Grid, deployed on Render |
+| [**SpecFirewall**](https://github.com/sahilSENPAII/SpecFirewall) <br/><sub>in progress</sub> | Turns Confluence ADRs and Jira specs into enforced guardrails for coding agents: changes are checked over MCP before push and by Bitbucket merge checks, with findings citing the exact ADR text and diff lines | FastAPI, Atlassian Forge, MCP, deterministic checks before an LLM judge, hash-chained waiver log |
 | [**Marg (Smart India Hackathon 2026)**](https://github.com/ranjesh24/sih-tracker) <br/><sub>4-person team project, I owned the backend and the ML workflow</sub> | City-wide multi-camera vehicle tracking and re-identification for Indian roads, fusing plate OCR, visual Re-ID and a spatio-temporal feasibility gate | YOLOv8 + ByteTrack, OSNet Re-ID, EasyOCR, FastAPI + SQLite + FAISS, React + TypeScript + Leaflet. Cleared the BIT Mesra internal round |
 | [**UPI Fraud Detection**](https://github.com/sahilSENPAII/upi-fraud-detection) | End-to-end fraud detection system on the PaySim dataset (6.3M transactions) | XGBoost, SMOTE for class imbalance, SHAP explanations, FastAPI + React, Dockerized |
 | [**Medical QA with LoRA**](https://github.com/sahilSENPAII/medical-qa-lora) | Fine-tuned LLaMA-3.2-1B-Instruct on MedQuAD with LoRA / PEFT on a Colab T4 | ROUGE-L 0.180 → 0.195, BERTScore-F1 0.839 → 0.841 |
@@ -47,7 +49,10 @@
 
 | Project | Contribution | Status |
 |---|---|---|
-| [**LiteLLM**](https://github.com/BerriAI/litellm) | [fix(responses): attribute a mid-stream 429 to the failing deployment](https://github.com/BerriAI/litellm/pull/46073): fixed a race where a mid-stream rate limit cooled down the healthy fallback deployment instead of the one that failed | In review |
+| [**Apache Airflow**](https://github.com/apache/airflow) | [Prevent bulk pool delete from removing default_pool](https://github.com/apache/airflow/pull/76566) | Merged |
+| [**Apache Airflow**](https://github.com/apache/airflow) | [Fix mapped XCom slices with out-of-range bounds returning wrong rows](https://github.com/apache/airflow/pull/75015) | Merged |
+| [**Apache Airflow**](https://github.com/apache/airflow) | [Apply note before state in bulk Dag run update so listeners see it](https://github.com/apache/airflow/pull/74890) | Merged |
+| [**Apache Airflow**](https://github.com/apache/airflow) | [Fix duplicated asset events when name_prefix_pattern matches all](https://github.com/apache/airflow/pull/74816) | Merged |
 
 ---
 
