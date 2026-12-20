@@ -19,7 +19,7 @@
 - Pre-final year B.Tech, Electronics & Communication Engineering, **BIT Mesra**
 - Former **SWE Intern @ NETSCOUT**, where I built a production LLM routing gateway
 - Interested in **LLM infrastructure**: gateways, routing, agent orchestration and reliable AI systems
-- Contributing to open source: 4 merged PRs in **Apache Airflow**
+- Contributing to open source: 5 merged PRs in **Apache Airflow**
 
 ---
 
